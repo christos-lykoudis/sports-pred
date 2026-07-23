@@ -41,7 +41,7 @@ RESULT_LABELS = {0: "Home Win", 1: "Draw", 2: "Away Win"}
 # (tune_draw_bias.py): accuracy is flat from 0.00 up to 0.10, while draw
 # usage climbs from ~1% to ~24% of predictions -- past 0.10, accuracy
 # starts dropping. Re-run tune_draw_bias.py if the model/features change.
-DRAW_BIAS = 0.2
+DRAW_BIAS = 0.175
 
 
 def train_final_model(matches: pd.DataFrame, all_cols: list) -> tuple:
