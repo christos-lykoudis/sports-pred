@@ -1,0 +1,381 @@
+Date,HomeTeam,AwayTeam,prediction,confidence
+2026-08-21,Arsenal,Coventry,Home Win,81.1
+2026-08-22,Hull,Man United,Away Win,64.9
+2026-08-22,Everton,Crystal Palace,Draw,27.5
+2026-08-22,Ipswich,Sunderland,Draw,26.2
+2026-08-22,Nottm Forest,Leeds,Home Win,47.4
+2026-08-22,Brentford,Tottenham,Home Win,51.6
+2026-08-23,Brighton,Aston Villa,Draw,28.4
+2026-08-23,Man City,Bournemouth,Home Win,65.7
+2026-08-23,Newcastle,Liverpool,Draw,24.7
+2026-08-24,Fulham,Chelsea,Draw,27.9
+2026-08-28,Crystal Palace,Man City,Away Win,60.5
+2026-08-29,Liverpool,Nottm Forest,Home Win,59.8
+2026-08-29,Bournemouth,Everton,Home Win,55.8
+2026-08-29,Coventry,Hull,Draw,28.7
+2026-08-29,Tottenham,Newcastle,Draw,24.3
+2026-08-30,Chelsea,Brighton,Draw,26.9
+2026-08-30,Leeds,Brentford,Draw,29.3
+2026-08-30,Sunderland,Fulham,Draw,27.7
+2026-08-30,Man United,Ipswich,Home Win,80.2
+2026-08-31,Aston Villa,Arsenal,Draw,26.5
+2026-09-04,Ipswich,Liverpool,Away Win,64.0
+2026-09-05,Newcastle,Bournemouth,Draw,28.1
+2026-09-05,Brentford,Sunderland,Home Win,49.4
+2026-09-05,Brighton,Leeds,Home Win,56.4
+2026-09-05,Fulham,Crystal Palace,Draw,27.0
+2026-09-05,Man City,Coventry,Home Win,82.0
+2026-09-05,Nottm Forest,Tottenham,Home Win,51.9
+2026-09-05,Hull,Aston Villa,Away Win,60.1
+2026-09-06,Everton,Man United,Away Win,49.1
+2026-09-06,Arsenal,Chelsea,Home Win,72.9
+2026-09-12,Bournemouth,Brentford,Home Win,50.4
+2026-09-12,Aston Villa,Nottm Forest,Home Win,57.4
+2026-09-12,Chelsea,Hull,Home Win,62.4
+2026-09-12,Crystal Palace,Ipswich,Home Win,60.4
+2026-09-12,Liverpool,Fulham,Home Win,59.4
+2026-09-12,Tottenham,Everton,Draw,28.7
+2026-09-12,Sunderland,Arsenal,Away Win,65.0
+2026-09-13,Coventry,Brighton,Away Win,54.4
+2026-09-13,Man United,Man City,Draw,24.5
+2026-09-14,Leeds,Newcastle,Draw,28.1
+2026-09-18,Brentford,Chelsea,Draw,27.9
+2026-09-19,Tottenham,Aston Villa,Draw,25.5
+2026-09-19,Brighton,Arsenal,Away Win,48.1
+2026-09-19,Everton,Ipswich,Home Win,61.2
+2026-09-19,Leeds,Crystal Palace,Draw,28.6
+2026-09-19,Man City,Sunderland,Home Win,76.3
+2026-09-19,Newcastle,Hull,Home Win,65.1
+2026-09-19,Nottm Forest,Coventry,Home Win,66.9
+2026-09-20,Bournemouth,Liverpool,Draw,27.3
+2026-09-20,Fulham,Man United,Away Win,47.5
+2026-10-10,Arsenal,Leeds,Home Win,78.4
+2026-10-10,Aston Villa,Brentford,Home Win,55.6
+2026-10-10,Chelsea,Bournemouth,Draw,28.1
+2026-10-10,Coventry,Newcastle,Away Win,47.7
+2026-10-10,Crystal Palace,Nottm Forest,Draw,27.9
+2026-10-10,Hull,Everton,Draw,27.1
+2026-10-10,Ipswich,Fulham,Away Win,51.6
+2026-10-10,Liverpool,Man City,Away Win,43.9
+2026-10-10,Man United,Tottenham,Home Win,68.5
+2026-10-10,Sunderland,Brighton,Away Win,45.7
+2026-10-17,Bournemouth,Sunderland,Home Win,58.5
+2026-10-17,Brentford,Liverpool,Draw,24.6
+2026-10-17,Brighton,Crystal Palace,Home Win,52.0
+2026-10-17,Everton,Chelsea,Draw,28.9
+2026-10-17,Fulham,Hull,Home Win,60.4
+2026-10-17,Leeds,Man United,Away Win,49.8
+2026-10-17,Man City,Ipswich,Home Win,82.3
+2026-10-17,Newcastle,Aston Villa,Draw,24.9
+2026-10-17,Nottm Forest,Arsenal,Away Win,59.7
+2026-10-17,Tottenham,Coventry,Home Win,55.6
+2026-10-24,Arsenal,Everton,Home Win,76.4
+2026-10-24,Aston Villa,Man City,Away Win,45.1
+2026-10-24,Chelsea,Tottenham,Home Win,50.8
+2026-10-24,Coventry,Fulham,Draw,26.6
+2026-10-24,Crystal Palace,Newcastle,Draw,28.1
+2026-10-24,Hull,Brentford,Away Win,47.0
+2026-10-24,Ipswich,Nottm Forest,Away Win,48.9
+2026-10-24,Liverpool,Brighton,Home Win,54.4
+2026-10-24,Man United,Bournemouth,Home Win,52.0
+2026-10-24,Sunderland,Leeds,Draw,27.3
+2026-10-31,Bournemouth,Leeds,Home Win,58.3
+2026-10-31,Aston Villa,Fulham,Home Win,57.1
+2026-10-31,Brentford,Nottm Forest,Draw,27.0
+2026-10-31,Chelsea,Man United,Draw,27.0
+2026-10-31,Coventry,Sunderland,Draw,26.2
+2026-10-31,Hull,Ipswich,Draw,27.5
+2026-10-31,Liverpool,Arsenal,Draw,25.6
+2026-10-31,Man City,Brighton,Home Win,68.5
+2026-10-31,Newcastle,Everton,Draw,26.6
+2026-10-31,Tottenham,Crystal Palace,Draw,27.7
+2026-11-07,Arsenal,Hull,Home Win,81.5
+2026-11-07,Brighton,Brentford,Home Win,48.9
+2026-11-07,Crystal Palace,Liverpool,Away Win,46.4
+2026-11-07,Everton,Coventry,Home Win,58.4
+2026-11-07,Fulham,Newcastle,Draw,27.2
+2026-11-07,Ipswich,Bournemouth,Away Win,63.1
+2026-11-07,Leeds,Tottenham,Draw,27.8
+2026-11-07,Man United,Aston Villa,Home Win,53.0
+2026-11-07,Nottm Forest,Man City,Away Win,55.5
+2026-11-07,Sunderland,Chelsea,Draw,27.9
+2026-11-21,Bournemouth,Nottm Forest,Home Win,55.2
+2026-11-21,Aston Villa,Sunderland,Home Win,59.1
+2026-11-21,Brentford,Everton,Draw,27.0
+2026-11-21,Chelsea,Leeds,Home Win,50.1
+2026-11-21,Coventry,Crystal Palace,Draw,27.4
+2026-11-21,Hull,Brighton,Away Win,52.6
+2026-11-21,Liverpool,Man United,Draw,27.1
+2026-11-21,Man City,Fulham,Home Win,74.4
+2026-11-21,Newcastle,Arsenal,Away Win,56.6
+2026-11-21,Tottenham,Ipswich,Home Win,55.7
+2026-11-28,Arsenal,Man City,Home Win,48.4
+2026-11-28,Brighton,Newcastle,Home Win,46.8
+2026-11-28,Crystal Palace,Hull,Home Win,58.4
+2026-11-28,Everton,Liverpool,Away Win,46.4
+2026-11-28,Fulham,Bournemouth,Draw,27.4
+2026-11-28,Ipswich,Aston Villa,Away Win,61.0
+2026-11-28,Leeds,Coventry,Home Win,56.1
+2026-11-28,Man United,Brentford,Home Win,60.8
+2026-11-28,Nottm Forest,Chelsea,Draw,27.5
+2026-11-28,Sunderland,Tottenham,Draw,27.2
+2026-12-02,Bournemouth,Brighton,Draw,26.7
+2026-12-02,Aston Villa,Everton,Home Win,58.6
+2026-12-02,Brentford,Arsenal,Away Win,57.9
+2026-12-02,Chelsea,Crystal Palace,Draw,26.5
+2026-12-02,Coventry,Ipswich,Home Win,47.8
+2026-12-02,Hull,Nottm Forest,Draw,27.8
+2026-12-02,Liverpool,Sunderland,Home Win,63.6
+2026-12-02,Man City,Leeds,Home Win,76.4
+2026-12-02,Newcastle,Man United,Away Win,45.9
+2026-12-02,Tottenham,Fulham,Draw,27.3
+2026-12-05,Bournemouth,Hull,Home Win,71.5
+2026-12-05,Aston Villa,Crystal Palace,Home Win,58.5
+2026-12-05,Brentford,Man City,Away Win,53.4
+2026-12-05,Chelsea,Liverpool,Away Win,44.5
+2026-12-05,Everton,Fulham,Draw,27.9
+2026-12-05,Leeds,Ipswich,Home Win,58.4
+2026-12-05,Man United,Coventry,Home Win,79.2
+2026-12-05,Newcastle,Sunderland,Home Win,51.8
+2026-12-05,Nottm Forest,Brighton,Draw,28.4
+2026-12-05,Tottenham,Arsenal,Away Win,63.2
+2026-12-12,Arsenal,Bournemouth,Home Win,68.7
+2026-12-12,Brighton,Everton,Home Win,50.6
+2026-12-12,Coventry,Aston Villa,Away Win,57.5
+2026-12-12,Crystal Palace,Man United,Away Win,50.3
+2026-12-12,Fulham,Brentford,Draw,27.5
+2026-12-12,Hull,Tottenham,Draw,27.6
+2026-12-12,Ipswich,Newcastle,Away Win,55.3
+2026-12-12,Liverpool,Leeds,Home Win,63.8
+2026-12-12,Man City,Chelsea,Home Win,71.7
+2026-12-12,Sunderland,Nottm Forest,Draw,27.8
+2026-12-19,Bournemouth,Coventry,Home Win,71.2
+2026-12-19,Arsenal,Man United,Home Win,58.9
+2026-12-19,Brentford,Newcastle,Draw,26.8
+2026-12-19,Brighton,Ipswich,Home Win,70.9
+2026-12-19,Chelsea,Aston Villa,Draw,28.3
+2026-12-19,Leeds,Fulham,Draw,28.4
+2026-12-19,Liverpool,Tottenham,Home Win,66.4
+2026-12-19,Man City,Hull,Home Win,82.5
+2026-12-19,Nottm Forest,Everton,Draw,26.6
+2026-12-19,Sunderland,Crystal Palace,Draw,27.8
+2026-12-26,Aston Villa,Leeds,Home Win,59.3
+2026-12-26,Coventry,Chelsea,Draw,28.2
+2026-12-26,Crystal Palace,Arsenal,Away Win,63.0
+2026-12-26,Everton,Sunderland,Draw,27.2
+2026-12-26,Fulham,Brighton,Draw,27.6
+2026-12-26,Hull,Liverpool,Away Win,61.2
+2026-12-26,Ipswich,Brentford,Away Win,52.1
+2026-12-26,Man United,Nottm Forest,Home Win,62.6
+2026-12-26,Newcastle,Man City,Away Win,51.8
+2026-12-26,Tottenham,Bournemouth,Away Win,45.7
+2026-12-30,Aston Villa,Liverpool,Draw,28.1
+2026-12-30,Coventry,Brentford,Draw,27.2
+2026-12-30,Crystal Palace,Bournemouth,Away Win,46.7
+2026-12-30,Everton,Man City,Away Win,60.1
+2026-12-30,Fulham,Arsenal,Away Win,57.9
+2026-12-30,Hull,Leeds,Draw,26.5
+2026-12-30,Ipswich,Chelsea,Away Win,51.7
+2026-12-30,Man United,Sunderland,Home Win,66.2
+2026-12-30,Newcastle,Nottm Forest,Draw,26.8
+2026-12-30,Tottenham,Brighton,Away Win,46.5
+2027-01-02,Bournemouth,Aston Villa,Draw,26.9
+2027-01-02,Arsenal,Ipswich,Home Win,81.4
+2027-01-02,Brentford,Crystal Palace,Draw,26.8
+2027-01-02,Brighton,Man United,Draw,28.4
+2027-01-02,Chelsea,Newcastle,Draw,26.7
+2027-01-02,Leeds,Everton,Draw,28.4
+2027-01-02,Liverpool,Coventry,Home Win,75.7
+2027-01-02,Man City,Tottenham,Home Win,79.0
+2027-01-02,Nottm Forest,Fulham,Draw,25.8
+2027-01-02,Sunderland,Hull,Home Win,56.7
+2027-01-06,Arsenal,Brentford,Home Win,73.0
+2027-01-06,Brighton,Bournemouth,Draw,28.1
+2027-01-06,Crystal Palace,Chelsea,Draw,28.9
+2027-01-06,Everton,Aston Villa,Draw,25.5
+2027-01-06,Fulham,Tottenham,Home Win,50.4
+2027-01-06,Ipswich,Coventry,Draw,29.5
+2027-01-06,Leeds,Man City,Away Win,63.6
+2027-01-06,Man United,Newcastle,Home Win,61.4
+2027-01-06,Nottm Forest,Hull,Home Win,64.6
+2027-01-06,Sunderland,Liverpool,Away Win,46.8
+2027-01-16,Bournemouth,Ipswich,Home Win,72.3
+2027-01-16,Aston Villa,Man United,Draw,29.4
+2027-01-16,Brentford,Brighton,Draw,27.9
+2027-01-16,Chelsea,Sunderland,Home Win,49.7
+2027-01-16,Coventry,Everton,Draw,27.3
+2027-01-16,Hull,Arsenal,Away Win,73.0
+2027-01-16,Liverpool,Crystal Palace,Home Win,60.5
+2027-01-16,Man City,Nottm Forest,Home Win,75.1
+2027-01-16,Newcastle,Fulham,Draw,26.6
+2027-01-16,Tottenham,Leeds,Draw,27.8
+2027-01-23,Arsenal,Newcastle,Home Win,73.9
+2027-01-23,Brighton,Man City,Away Win,46.3
+2027-01-23,Crystal Palace,Tottenham,Draw,28.8
+2027-01-23,Everton,Brentford,Draw,28.5
+2027-01-23,Fulham,Aston Villa,Draw,24.3
+2027-01-23,Ipswich,Hull,Draw,28.8
+2027-01-23,Leeds,Chelsea,Draw,28.9
+2027-01-23,Man United,Liverpool,Home Win,49.8
+2027-01-23,Nottm Forest,Bournemouth,Draw,27.9
+2027-01-23,Sunderland,Coventry,Home Win,55.9
+2027-01-30,Bournemouth,Fulham,Home Win,53.3
+2027-01-30,Aston Villa,Ipswich,Home Win,75.3
+2027-01-30,Brentford,Man United,Away Win,46.9
+2027-01-30,Chelsea,Nottm Forest,Draw,26.6
+2027-01-30,Coventry,Leeds,Draw,26.9
+2027-01-30,Hull,Crystal Palace,Draw,27.2
+2027-01-30,Liverpool,Everton,Home Win,60.3
+2027-01-30,Man City,Arsenal,Draw,28.5
+2027-01-30,Newcastle,Brighton,Draw,28.4
+2027-01-30,Tottenham,Sunderland,Draw,27.5
+2027-02-06,Arsenal,Liverpool,Home Win,63.5
+2027-02-06,Brighton,Hull,Home Win,68.2
+2027-02-06,Crystal Palace,Coventry,Home Win,57.8
+2027-02-06,Everton,Newcastle,Draw,28.1
+2027-02-06,Fulham,Man City,Away Win,56.9
+2027-02-06,Ipswich,Tottenham,Draw,27.1
+2027-02-06,Leeds,Bournemouth,Draw,25.7
+2027-02-06,Man United,Chelsea,Home Win,61.3
+2027-02-06,Nottm Forest,Brentford,Draw,28.1
+2027-02-06,Sunderland,Aston Villa,Draw,25.2
+2027-02-10,Aston Villa,Bournemouth,Draw,27.3
+2027-02-10,Coventry,Liverpool,Away Win,59.4
+2027-02-10,Crystal Palace,Brentford,Draw,28.5
+2027-02-10,Everton,Leeds,Draw,27.4
+2027-02-10,Fulham,Nottm Forest,Draw,26.5
+2027-02-10,Hull,Sunderland,Draw,26.3
+2027-02-10,Ipswich,Arsenal,Away Win,72.8
+2027-02-10,Man United,Brighton,Home Win,57.2
+2027-02-10,Newcastle,Chelsea,Draw,28.2
+2027-02-10,Tottenham,Man City,Away Win,63.9
+2027-02-20,Bournemouth,Crystal Palace,Home Win,55.6
+2027-02-20,Arsenal,Fulham,Home Win,74.6
+2027-02-20,Brentford,Coventry,Home Win,62.5
+2027-02-20,Brighton,Tottenham,Home Win,57.5
+2027-02-20,Chelsea,Ipswich,Home Win,64.4
+2027-02-20,Leeds,Aston Villa,Draw,25.6
+2027-02-20,Liverpool,Hull,Home Win,76.3
+2027-02-20,Man City,Newcastle,Home Win,71.2
+2027-02-20,Nottm Forest,Man United,Away Win,46.9
+2027-02-20,Sunderland,Everton,Draw,27.7
+2027-02-27,Aston Villa,Chelsea,Home Win,56.1
+2027-02-27,Coventry,Bournemouth,Away Win,57.3
+2027-02-27,Crystal Palace,Sunderland,Draw,27.2
+2027-02-27,Everton,Nottm Forest,Draw,27.9
+2027-02-27,Fulham,Leeds,Home Win,46.7
+2027-02-27,Hull,Man City,Away Win,73.6
+2027-02-27,Ipswich,Brighton,Away Win,58.8
+2027-02-27,Man United,Arsenal,Draw,25.7
+2027-02-27,Newcastle,Brentford,Draw,27.3
+2027-02-27,Tottenham,Liverpool,Away Win,49.3
+2027-03-03,Bournemouth,Tottenham,Home Win,57.9
+2027-03-03,Arsenal,Crystal Palace,Home Win,76.3
+2027-03-03,Brentford,Ipswich,Home Win,66.3
+2027-03-03,Brighton,Fulham,Home Win,46.9
+2027-03-03,Chelsea,Coventry,Home Win,62.5
+2027-03-03,Leeds,Hull,Home Win,56.9
+2027-03-03,Liverpool,Aston Villa,Home Win,49.7
+2027-03-03,Man City,Everton,Home Win,75.1
+2027-03-03,Nottm Forest,Newcastle,Draw,27.9
+2027-03-03,Sunderland,Man United,Away Win,49.7
+2027-03-13,Bournemouth,Newcastle,Home Win,51.7
+2027-03-13,Aston Villa,Hull,Home Win,72.6
+2027-03-13,Chelsea,Arsenal,Away Win,54.8
+2027-03-13,Coventry,Man City,Away Win,71.6
+2027-03-13,Crystal Palace,Fulham,Draw,29.7
+2027-03-13,Leeds,Brighton,Draw,27.8
+2027-03-13,Liverpool,Ipswich,Home Win,75.9
+2027-03-13,Man United,Everton,Home Win,64.5
+2027-03-13,Sunderland,Brentford,Draw,27.9
+2027-03-13,Tottenham,Nottm Forest,Draw,28.4
+2027-03-20,Arsenal,Sunderland,Home Win,78.3
+2027-03-20,Brentford,Bournemouth,Draw,28.2
+2027-03-20,Brighton,Coventry,Home Win,69.4
+2027-03-20,Everton,Tottenham,Draw,28.3
+2027-03-20,Fulham,Liverpool,Draw,24.6
+2027-03-20,Hull,Chelsea,Draw,27.6
+2027-03-20,Ipswich,Crystal Palace,Draw,26.7
+2027-03-20,Man City,Man United,Home Win,60.0
+2027-03-20,Newcastle,Leeds,Home Win,50.6
+2027-03-20,Nottm Forest,Aston Villa,Draw,25.1
+2027-04-10,Bournemouth,Man City,Away Win,46.4
+2027-04-10,Aston Villa,Brighton,Home Win,51.6
+2027-04-10,Chelsea,Fulham,Draw,26.9
+2027-04-10,Coventry,Arsenal,Away Win,71.3
+2027-04-10,Crystal Palace,Everton,Draw,27.8
+2027-04-10,Leeds,Nottm Forest,Draw,28.5
+2027-04-10,Liverpool,Newcastle,Home Win,58.3
+2027-04-10,Man United,Hull,Home Win,79.2
+2027-04-10,Sunderland,Ipswich,Home Win,58.0
+2027-04-10,Tottenham,Brentford,Draw,25.2
+2027-04-17,Arsenal,Aston Villa,Home Win,64.4
+2027-04-17,Brentford,Leeds,Home Win,49.4
+2027-04-17,Brighton,Chelsea,Home Win,50.3
+2027-04-17,Everton,Bournemouth,Away Win,46.4
+2027-04-17,Fulham,Sunderland,Draw,26.0
+2027-04-17,Hull,Coventry,Draw,28.9
+2027-04-17,Ipswich,Man United,Away Win,65.0
+2027-04-17,Man City,Crystal Palace,Home Win,75.7
+2027-04-17,Newcastle,Tottenham,Home Win,52.6
+2027-04-17,Nottm Forest,Liverpool,Draw,25.1
+2027-04-24,Bournemouth,Arsenal,Draw,25.1
+2027-04-24,Aston Villa,Coventry,Home Win,74.4
+2027-04-24,Brentford,Fulham,Draw,27.1
+2027-04-24,Chelsea,Man City,Away Win,52.8
+2027-04-24,Everton,Brighton,Draw,28.3
+2027-04-24,Leeds,Liverpool,Away Win,46.8
+2027-04-24,Man United,Crystal Palace,Home Win,64.5
+2027-04-24,Newcastle,Ipswich,Home Win,66.0
+2027-04-24,Nottm Forest,Sunderland,Home Win,47.5
+2027-04-24,Tottenham,Hull,Home Win,54.2
+2027-05-01,Arsenal,Tottenham,Home Win,78.2
+2027-05-01,Brighton,Nottm Forest,Home Win,49.4
+2027-05-01,Coventry,Man United,Away Win,62.0
+2027-05-01,Crystal Palace,Aston Villa,Draw,25.4
+2027-05-01,Fulham,Everton,Draw,26.7
+2027-05-01,Hull,Bournemouth,Away Win,57.6
+2027-05-01,Ipswich,Leeds,Draw,26.7
+2027-05-01,Liverpool,Chelsea,Home Win,58.2
+2027-05-01,Man City,Brentford,Home Win,71.6
+2027-05-01,Sunderland,Newcastle,Draw,28.2
+2027-05-08,Bournemouth,Man United,Draw,28.6
+2027-05-08,Brentford,Aston Villa,Draw,27.4
+2027-05-08,Brighton,Sunderland,Home Win,55.7
+2027-05-08,Everton,Hull,Home Win,59.3
+2027-05-08,Fulham,Ipswich,Home Win,62.8
+2027-05-08,Leeds,Arsenal,Away Win,63.9
+2027-05-08,Man City,Liverpool,Home Win,63.1
+2027-05-08,Newcastle,Coventry,Home Win,65.1
+2027-05-08,Nottm Forest,Crystal Palace,Home Win,47.1
+2027-05-08,Tottenham,Chelsea,Draw,26.5
+2027-05-15,Arsenal,Nottm Forest,Home Win,74.9
+2027-05-15,Aston Villa,Newcastle,Home Win,55.3
+2027-05-15,Chelsea,Everton,Draw,26.6
+2027-05-15,Coventry,Tottenham,Draw,27.0
+2027-05-15,Crystal Palace,Brighton,Draw,28.2
+2027-05-15,Hull,Fulham,Away Win,49.0
+2027-05-15,Ipswich,Man City,Away Win,74.4
+2027-05-15,Liverpool,Brentford,Home Win,59.2
+2027-05-15,Man United,Leeds,Home Win,64.9
+2027-05-15,Sunderland,Bournemouth,Away Win,45.9
+2027-05-23,Bournemouth,Chelsea,Home Win,50.7
+2027-05-23,Brentford,Hull,Home Win,63.0
+2027-05-23,Brighton,Liverpool,Draw,24.8
+2027-05-23,Everton,Arsenal,Away Win,61.1
+2027-05-23,Fulham,Coventry,Home Win,63.1
+2027-05-23,Leeds,Sunderland,Draw,27.0
+2027-05-23,Man City,Aston Villa,Home Win,65.2
+2027-05-23,Newcastle,Crystal Palace,Draw,26.8
+2027-05-23,Nottm Forest,Ipswich,Home Win,66.8
+2027-05-23,Tottenham,Man United,Away Win,49.6
+2027-05-30,Arsenal,Brighton,Home Win,68.5
+2027-05-30,Aston Villa,Tottenham,Home Win,61.8
+2027-05-30,Chelsea,Brentford,Draw,27.0
+2027-05-30,Coventry,Nottm Forest,Draw,27.2
+2027-05-30,Crystal Palace,Leeds,Draw,27.4
+2027-05-30,Hull,Newcastle,Away Win,49.1
+2027-05-30,Ipswich,Everton,Away Win,47.7
+2027-05-30,Liverpool,Bournemouth,Home Win,49.6
+2027-05-30,Man United,Fulham,Home Win,62.5
+2027-05-30,Sunderland,Man City,Away Win,64.0

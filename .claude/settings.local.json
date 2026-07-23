@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"../venv/Scripts/python.exe\" tune_draw_bias.py)"
+    ]
+  }
+}
